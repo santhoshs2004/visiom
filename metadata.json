@@ -1,0 +1,7 @@
+{
+  "name": "Vision Voice",
+  "description": "Capture photos and hear them described in your preferred language using Gemini Vision and TTS.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
